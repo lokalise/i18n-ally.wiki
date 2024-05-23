@@ -22,6 +22,8 @@ You would need to
 
 Prerequisites:
 * VS Code to contribute to the extension development,
+* node version: v18.19.0
+* yarn version: 1.22.19
 * Extensions listed in [the project recommendation](https://github.com/antfu/i18n-ally/blob/master/.vscode/extensions.json).
 
 Development:
